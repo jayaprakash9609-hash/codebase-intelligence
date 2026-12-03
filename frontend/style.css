@@ -1,0 +1,109 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 17px;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+/* Analyzer section */
+.analyzer {
+    background-color: #1e293b;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.analyzer h2 {
+    margin-bottom: 15px;
+}
+
+.analyzer p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+/* Input field */
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #475569;
+    border-radius: 7px;
+    background-color: #0f172a;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+/* Analyze button */
+button {
+    padding: 14px 25px;
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0369a1;
+}
+
+/* Results section */
+#results {
+    background-color: #1e293b;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+#results h2 {
+    margin-bottom: 12px;
+}
+
+#results p {
+    color: #94a3b8;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .analyzer {
+        padding: 22px;
+    }
+}

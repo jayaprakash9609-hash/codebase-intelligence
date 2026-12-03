@@ -1,0 +1,13 @@
+{
+    "ai-service/calculator_demo.py": [
+        "ai-service/math_utils.py"
+    ],
+    "ai-service/code_structure_analyzer.py": [],
+    "ai-service/dependency_analyzer.py": [],
+    "ai-service/github_api_test.py": [],
+    "ai-service/list_repository_files.py": [],
+    "ai-service/math_utils.py": [],
+    "ai-service/recursive_repository_scanner.py": [],
+    "ai-service/repository_analyzer.py": [],
+    "ai-service/repository_code_reader.py": []
+}

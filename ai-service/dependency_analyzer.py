@@ -1,4 +1,4 @@
-
+from pathlib import Path
 import ast
 import json
 import base64
@@ -138,6 +138,15 @@ def analyze_dependencies():
 
         else:
             print("  None")
+
+    
+    # Save dependency information as JSON
+    output_path = Path(__file__).with_name("dependency_graph.json")
+
+    with output_path.open("w", encoding="utf-8") as file:
+        json.dump(dependencies, file, indent=4)
+
+    print("\nDependency graph saved to:", output_path)
 
     # Step 4: Display summary
     total_edges = sum(
